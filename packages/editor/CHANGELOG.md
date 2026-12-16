@@ -1,5 +1,15 @@
 # @react-email/editor
 
+## 1.8.17
+
+### Patch Changes
+
+- 5cf10eb: Custom CSS no longer overrides theme styles in the editor canvas, matching the rendered email where theme styles are inlined
+- d7fdb52: Give the link URL input in the bubble menu's link selector an accessible name.
+- 5f07a41: Expose the slash command menu to screen readers, so the highlighted option is announced as you move through it with the arrow keys.
+- Updated dependencies [b04d4b8]
+  - react-email@6.11.21
+
 ## 1.8.16
 
 ### Patch Changes
